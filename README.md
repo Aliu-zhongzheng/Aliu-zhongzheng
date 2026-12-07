@@ -4,7 +4,7 @@ PHP / Laravel full-stack developer. I build back-office automation where the out
 
 ## Working on
 
-**[saas-ai](https://github.com/Aliu-zhongzheng/saas-ai)** — Invoice intake and risk pre-screening for bookkeeping firms. Laravel 12 + Vue 3, multi-tenant with row-level isolation, nine deterministic risk rules that run before any model does. The disclaimer sits in the interface, not in the contract.
+**[saas-ai](https://github.com/Aliu-zhongzheng/saas-ai)** — Invoice intake and risk pre-screening for bookkeeping firms. Laravel 12 + Vue 3, multi-tenant with row-level isolation, eight deterministic risk rules that run before any model does. The disclaimer sits in the interface, not in the contract. · [Write-up](https://juejin.cn/post/7716008835849879578)
 
 **[laravel-compat](https://github.com/Aliu-zhongzheng/laravel-compat)** — Static compatibility audit for legacy Laravel projects. Wraps PHPCompatibility 10.x and turns the output into a Markdown report you can hand to a client before quoting a migration.
 
